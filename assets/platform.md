@@ -8,7 +8,7 @@ Give a small or medium municipality early flood-risk information and a way to te
 
 ## What it contains
 
-Ingestion pipelines, NGSI-LD publishing, a soil-saturation CNN, a LightGBM flood-risk classifier, what-if scenarios, a staff dashboard, and citizen alerts that a person approves before they are sent. The main code areas are listed in [`src/README.md`](../src/README.md).
+Ingestion pipelines, NGSI-LD publishing, a soil-saturation CNN, a LightGBM flood-risk classifier, what-if scenarios, a staff dashboard (jobs, MLOps, audit, toolbox sidecars), and citizen alerts that a person approves before they are sent. The stack runs with `docker compose up` or the host `./setup` workflow. The main code areas are listed in [`src/README.md`](../src/README.md).
 
 ## Licence
 
@@ -20,4 +20,4 @@ Apache License 2.0. See the `LICENSE` file in the code repository.
 
 ## Status
 
-In active development and in use for the two pilot municipalities. Ready to be submitted to the LDT4SSC Assets and Services Repository when that repository opens.
+In active development for Pangaion and Limanu. Docker Compose deployment and EU LDT Toolbox sidecars are documented in the code repository. Ready for the LDT4SSC Assets and Services Repository when submissions open; flood KServe images are also described for the EU LDT Marketplace ([marketplace-models.md](marketplace-models.md)).

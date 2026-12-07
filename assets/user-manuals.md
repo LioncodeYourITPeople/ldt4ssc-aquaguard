@@ -30,4 +30,4 @@ The manuals are published inside the Apache-2.0 code repository. This descriptio
 
 ## Status
 
-Current with the citizen-alert and scenario features delivered through October 2026.
+Current with citizen alerts, scenarios, and the staff dashboard as of December 2026.

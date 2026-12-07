@@ -2,7 +2,7 @@
 
 AquaGuard is the LDT4SSC WS2 pilot for **flood resilience** in the municipalities of **Pangaion (Greece)** and **Limanu (Romania)**. It is a local digital twin that uses Copernicus Sentinel imagery, ECMWF weather forecasts, and open EU geospatial data to support early warning and planning scenarios, without local IoT sensor hardware.
 
-This repository is the pilot’s public record: who is involved, what has been achieved since development started in July 2026, and where the reusable outputs live. The software itself is in the [AquaGuard code repository](https://github.com/LioncodeYourITPeople/aqua-guard).
+This repository is the pilot’s public record: who is involved, what has been achieved since development started in July 2026, and where the reusable outputs live. The software itself is in the [AquaGuard code repository](https://github.com/LioncodeYourITPeople/aqua-guard). Recent work adds Docker Compose deployment, operator dashboards, EU LDT Toolbox sidecars, and KServe packages for the Marketplace.
 
 - [`pilot.yaml`](pilot.yaml) — name, municipalities, consortium, and contacts.
 - [`updates/`](updates/) — the chronological progress record (milestones, lessons, and assets).
