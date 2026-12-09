@@ -10,7 +10,7 @@ tags:
 work_strand: WS2
 authors:
   - name: "Konstantinos Despoinidis"
-    organisation: "LIONCODE PC"
+    organisation: "LIONCODE EE"
 related_assets:
   - "https://github.com/LioncodeYourITPeople/aqua-guard/tree/main/docs/ml"
   - "https://github.com/LioncodeYourITPeople/aqua-guard/tree/main/docs/ingestion"

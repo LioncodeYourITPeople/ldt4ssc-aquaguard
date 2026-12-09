@@ -10,7 +10,7 @@ tags:
 work_strand: WS2
 authors:
   - name: "Konstantinos Despoinidis"
-    organisation: "LIONCODE PC"
+    organisation: "LIONCODE EE"
 related_assets:
   - "https://github.com/LioncodeYourITPeople/aqua-guard/blob/main/docs/marketplace/Listing.md"
   - "https://github.com/LioncodeYourITPeople/aqua-guard/tree/main/kserve"

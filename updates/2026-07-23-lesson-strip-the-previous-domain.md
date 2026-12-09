@@ -9,7 +9,7 @@ tags:
 work_strand: WS2
 authors:
   - name: "Konstantinos Despoinidis"
-    organisation: "LIONCODE PC"
+    organisation: "LIONCODE EE"
 ---
 
 AquaGuard began as a fork of another local digital twin. Renaming the repository was the small part. The pilot only became AquaGuard after the old place names, the air-quality models, and the leftover filters were removed from the dashboard, the broker, the tests, and the documentation.

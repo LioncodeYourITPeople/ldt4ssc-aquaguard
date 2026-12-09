@@ -8,7 +8,7 @@ tags:
 work_strand: WS2
 authors:
   - name: "Konstantinos Despoinidis"
-    organisation: "LIONCODE PC"
+    organisation: "LIONCODE EE"
 related_assets:
   - "https://github.com/LioncodeYourITPeople/ldt4ssc-aquaguard/blob/main/pilot.yaml"
 ---
