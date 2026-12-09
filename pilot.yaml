@@ -48,8 +48,11 @@ focus_areas:
 
 # The consortium members participating in this pilot
 consortium:
-  - name: LIONCODE EE
+  - name: Multiversal
     role: Pilot lead
+    country_code: GR
+  - name: LIONCODE EE
+    role: Technology
     country_code: GR
     website: https://lioncode.gr
   - name: Municipality of Pangaion
@@ -60,10 +63,20 @@ consortium:
     role: Public authority
     country_code: RO
     website: https://primarialimanu.ro
-  - name: LabGeo — Aristotle University of Thessaloniki
+  - name: Union Code - X
+    role: Technology
+    country_code: GR
+  - name: Progresso Consulting
+    role: Project management
+    country_code: GR
+    website: https://www.progresso.gr
+  - name: International Hellenic University
     role: Research
     country_code: GR
-    website: https://www.auth.gr
+    website: https://www.ihu.edu.gr
+  - name: FMD
+    role: Technology
+    country_code: RO
 
 # Primary contact for the pilot
 contact:
@@ -72,10 +85,10 @@ contact:
   organisation: LIONCODE EE
 
 # Date the pilot started (ISO 8601 format: YYYY-MM-DD)
-start_date: 2026-06-01
+start_date: 2026-08-01
 
 # Optional: expected end date of the pilot (18 months)
-end_date: 2027-11-30
+end_date: 2028-02-29
 
 # Optional: list of external repositories or websites associated with this pilot
 external_links:
