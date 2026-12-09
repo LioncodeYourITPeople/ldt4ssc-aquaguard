@@ -21,10 +21,11 @@ name: AquaGuard
 
 # Short description of the pilot (one or two sentences)
 description: >
-  Cross-border Local Digital Twin for Pangaion (Greece) and Limanu
-  (Romania) that uses Copernicus Sentinel, ECMWF weather forecasts, and
-  open EU geospatial data to deliver flood-risk early warning and
-  policy what-if scenarios — without local IoT sensor hardware.
+  Cross-border Local Digital Twin for Pangaion (Greece) and a second
+  European municipality (to be confirmed) that uses Copernicus Sentinel,
+  ECMWF weather forecasts, and open EU geospatial data to deliver
+  flood-risk early warning and policy what-if scenarios — without local
+  IoT sensor hardware.
 
 # LDT4SSC work strand: WS1, WS2, or WS3
 work_strand: WS2
@@ -34,9 +35,7 @@ locations:
   - city: Pangaion
     country: Greece
     country_code: GR
-  - city: Limanu
-    country: Romania
-    country_code: RO
+  - city: second pilot site to be confirmed
 
 # The thematic focus areas of the pilot, drawn from the LDT4SSC topic list.
 # Pick all that apply. The full list is documented in the LDT4SSC Knowledge
@@ -48,46 +47,41 @@ focus_areas:
 
 # The consortium members participating in this pilot
 consortium:
-  - name: Multiversal
-    role: Pilot lead
+  - name: Multiversal IKE
+    role: Pilot lead / Coordination
     country_code: GR
   - name: LIONCODE EE
-    role: Technology
+    role: Technology (GIS, satellite data, platform)
     country_code: GR
     website: https://lioncode.gr
+  - name: Union Code X
+    role: Technology (AI/ML)
+    country_code: GR
+  - name: Progresso
+    role: Advisory (data governance, sustainability)
+    country_code: GR
+    website: https://www.progresso.gr
+  - name: International Hellenic University
+    role: Research (scientific validation)
+    country_code: GR
+    website: https://www.ihu.edu.gr
   - name: Municipality of Pangaion
     role: Public authority
     country_code: GR
     website: https://dimospaggaiou.gr
-  - name: Commune of Limanu
-    role: Public authority
-    country_code: RO
-    website: https://primarialimanu.ro
-  - name: Union Code - X
-    role: Technology
-    country_code: GR
-  - name: Progresso Consulting
-    role: Project management
-    country_code: GR
-    website: https://www.progresso.gr
-  - name: International Hellenic University
-    role: Research
-    country_code: GR
-    website: https://www.ihu.edu.gr
-  - name: FMD
-    role: Technology
+  - name: Fundatia Magdalena Deijs
+    role: Civil society (citizen engagement)
     country_code: RO
 
 # Primary contact for the pilot
 contact:
-  name: Chrysafis Nathanailidis
-  email: nathanailidis@lioncode.gr
-  organisation: LIONCODE EE
+  name: Κωνσταντίνος Τσαντάκος
+  organisation: Multiversal IKE
 
 # Date the pilot started (ISO 8601 format: YYYY-MM-DD)
 start_date: 2026-08-31
 
-# Optional: expected end date of the pilot (18 months)
+# Expected end date per the grant agreement
 end_date: 2028-02-29
 
 # Optional: list of external repositories or websites associated with this pilot
